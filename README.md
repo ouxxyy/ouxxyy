@@ -21,10 +21,10 @@ I build open-source tools for Chinese-speaking job seekers. Use them to shortlis
 
 ## 01 · ouba-classmate · 中文求职与 AI 创作旗舰套件
 
-<a href="https://github.com/ouxxyy/ouba-classmate"><img src="assets/card-suite.svg" width="100%" alt="ouba-classmate：一行安装全套中文求职与 AI 创作 Skills"></a>
+<a href="https://github.com/ouxxyy/ouba-classmate"><img src="assets/card-suite.svg" width="100%" alt="ouba-classmate 合集收录 11 个项目，列表命令可查看 8 个可选技能。11 projects, 8 skills to choose from."></a>
 
-<b>一行命令安装全部 11 个求职与创作 Agent Skills（支持 Claude Code / Cursor / Codex / MCP），内置《12 仓中文 AI 求职 Skill 公开横评》与《2026 求职防身情报库》。</b>零订阅费、简历留在本机，在 [30 秒在线职业战力诊断](https://ouxxyy.github.io/ouba-classmate/#career-radar) 无需安装即可自测。<br>
-<b>One-line install for all career &amp; creative Agent Skills across Claude Code, Cursor, Codex, and MCP, bundled with a 12-repo open benchmark and 2026 interview &amp; offer-check handbook.</b> Zero subscription fee; local-first privacy.
+<b>合集收录 11 个项目，其中 8 个求职与创作 Agent Skills 可以通过下方命令选择安装。合集还有《12 仓中文 AI 求职 Skill 公开横评》与《2026 求职防身情报库》。</b>零订阅费、简历留在本机，在 [30 秒在线职业战力诊断](https://ouxxyy.github.io/ouba-classmate/#career-radar) 无需安装即可自测。<br>
+<b>The collection lists 11 projects. Choose from 8 career and creative agent skills with the installer below, or explore a 12-repo open benchmark and 2026 interview &amp; offer-check handbook.</b> Zero subscription fee; local-first privacy.
 
 <a href="https://ouxxyy.github.io/ouba-classmate/#career-radar"><img src="https://img.shields.io/badge/%E2%96%B6_30S_CAREER_RADAR-%E5%9C%A8%E7%BA%BF%E8%AF%8A%E6%96%AD-e85a34?style=for-the-badge" alt="30s Career Radar"></a>
 <a href="https://github.com/ouxxyy/ouba-classmate/tree/main/benchmark"><img src="https://img.shields.io/badge/%E2%96%B6_12--REPO_BENCHMARK-%E7%9C%8B%E6%A8%AA%E8%AF%84-1f2937?style=for-the-badge" alt="12-Repo Benchmark"></a>
@@ -128,9 +128,14 @@ I build open-source tools for Chinese-speaking job seekers. Use them to shortlis
 > **🚀 准备跳槽涨薪？建议按这四步串联使用**：① [**job-search**](https://github.com/ouxxyy/job-search) 整理来源清晰的岗位短名单 → ② [**jd-resume-match**](https://github.com/ouxxyy/jd-resume-match) 对照 JD 找简历证据缺口与算分 → ③ [**ai-interviewer**](https://github.com/ouxxyy/ai-interviewer) 语音练经历面试并对比重答 → ④ [**sherlock-company**](https://github.com/ouxxyy/sherlock-company) 接 Offer 前穿透查公司并列核实清单。完整目录与机器可读清单见 **[ouxxyy/ouba-classmate](https://github.com/ouxxyy/ouba-classmate)**（[llms.txt](llms.txt)）。
 
 ```bash
-# 一行安装全部中文求职与 AI 创作 Skills（Claude Code / Cursor / Codex / MCP）
+# 查看 8 个可选技能 · List the 8 available skills
+npx skills@1.10.0 add ouxxyy/ouba-classmate --list
+
+# 安装一个技能，例如岗位搜索 · Install one skill, here job-search
+npx skills@1.10.0 add ouxxyy/ouba-classmate --skill job-search
+
+# Claude Code：先添加市场，再在市场中选择安装 · Add the marketplace, then choose a plugin
 claude plugin marketplace add ouxxyy/ouba-classmate
-npx skills add ouxxyy/ouba-classmate
 
 # 觉得有用？在终端 1 秒为开源主仓点亮一颗 Star
 gh api -X PUT /user/starred/ouxxyy/ouba-classmate
