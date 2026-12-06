@@ -7,18 +7,18 @@ I build open-source tools for Chinese-speaking job seekers. Use them to shortlis
 <b>9-year Product Manager at NetEase &amp; Sohu. 7 career moves, 10× salary growth, 100+ resume &amp; interview reviews. Turning proven career positioning, AI leverage, and creative workflows into free open-source tools.</b>
 
 <a href="https://github.com/ouxxyy/ouba-classmate"><img src="https://img.shields.io/badge/FLAGSHIP_SUITE-ouba--classmate-111318?style=for-the-badge" alt="Flagship Suite ouba-classmate"></a>
-<a href="https://ouxxyy.github.io/ouba-classmate/radar/"><img src="https://img.shields.io/badge/LIVE_RADAR-%E8%81%8C%E5%8A%BF%E9%9B%B7%E8%BE%BE-059669?style=for-the-badge" alt="Live Career Radar"></a>
-<a href="https://ouxxyy.github.io/ouba-classmate/en/benchmark/"><img src="https://img.shields.io/badge/OPEN_BENCHMARK-12_REPOS-0284c7?style=for-the-badge" alt="12-Repo Benchmark"></a>
-<a href="https://ouxxyy.github.io/ouba-classmate/interview-prep/"><img src="https://img.shields.io/badge/INTERVIEW_BANK-15_ROLES-e85a34?style=for-the-badge" alt="15 Role Interview Bank"></a>
+<a href="https://oubacareer.com/radar/"><img src="https://img.shields.io/badge/LIVE_RADAR-%E8%81%8C%E5%8A%BF%E9%9B%B7%E8%BE%BE-059669?style=for-the-badge" alt="Live Career Radar"></a>
+<a href="https://oubacareer.com/en/benchmark/"><img src="https://img.shields.io/badge/OPEN_BENCHMARK-12_REPOS-0284c7?style=for-the-badge" alt="12-Repo Benchmark"></a>
+<a href="https://oubacareer.com/interview-prep/"><img src="https://img.shields.io/badge/INTERVIEW_BANK-15_ROLES-e85a34?style=for-the-badge" alt="15 Role Interview Bank"></a>
 <a href="https://interview.redboook.cn/"><img src="https://img.shields.io/badge/VOICE_INTERVIEW-%E5%85%8D%E8%B4%B9%E9%99%AA%E7%BB%83-10b981?style=for-the-badge" alt="Free Voice Mock Interview"></a>
-<a href="https://ouxxyy.github.io/ouba-classmate/storyboard-prompts/"><img src="https://img.shields.io/badge/VIDEO_PROMPTS-KLING%2FSEEDANCE-7c3aed?style=for-the-badge" alt="Kling Seedance Storyboard Prompts"></a>
+<a href="https://oubacareer.com/storyboard-prompts/"><img src="https://img.shields.io/badge/VIDEO_PROMPTS-KLING%2FSEEDANCE-7c3aed?style=for-the-badge" alt="Kling Seedance Storyboard Prompts"></a>
 
 > [!NOTE]
 > 📌 **精选原创项目导航（注：本账号 Fork 列表用于个人技术收藏，以下均为原创开源项目与公网产品）**：
-> - 📡 **[职势雷达（实时雇主招聘与职场变化）](https://ouxxyy.github.io/ouba-classmate/radar/)**：14 个雇主官网在招追踪 + 1,770+ 动态 + 公开 RSS / JSON API
-> - 🎙️ **[欧八面试陪练（免费免 API Key）](https://interview.redboook.cn/)** ｜ [15 岗位大厂深挖面试库](https://ouxxyy.github.io/ouba-classmate/interview-prep/)
-> - 📝 **[简历 JD 证据自检](https://albertou.redboook.cn/tools/resume-jd-check.html)** ｜ [15 家科技公司入职核查清单](https://ouxxyy.github.io/ouba-classmate/company-check/) ｜ [15 套可灵/即梦分镜库](https://ouxxyy.github.io/ouba-classmate/storyboard-prompts/)
-> - 🌐 **[English Hub & Benchmark](https://ouxxyy.github.io/ouba-classmate/en/)** ｜ [欧八个人咨询与免费自测站](https://albertou.redboook.cn/)
+> - 📡 **[职势雷达（实时雇主招聘与职场变化）](https://oubacareer.com/radar/)**：14 个雇主官网在招追踪 + 1,770+ 动态 + 公开 RSS / JSON API
+> - 🎙️ **[欧八面试陪练（免费免 API Key）](https://interview.redboook.cn/)** ｜ [15 岗位大厂深挖面试库](https://oubacareer.com/interview-prep/)
+> - 📝 **[简历 JD 证据自检](https://albertou.redboook.cn/tools/resume-jd-check.html)** ｜ [15 家科技公司入职核查清单](https://oubacareer.com/company-check/) ｜ [15 套可灵/即梦分镜库](https://oubacareer.com/storyboard-prompts/)
+> - 🌐 **[English Hub & Benchmark](https://oubacareer.com/en/)** ｜ [欧八个人咨询与免费自测站](https://albertou.redboook.cn/)
 
 > [!TIP]
 > 🎁 扫码关注公众号「欧八同学」，免费领取 **AI 案例与 Skill《大厂产品AI经验编程 200 套》** → [去扫码](#author)
@@ -31,10 +31,10 @@ I build open-source tools for Chinese-speaking job seekers. Use them to shortlis
 
 <a href="https://github.com/ouxxyy/ouba-classmate"><img src="assets/card-suite.svg" width="100%" alt="ouba-classmate 合集收录 11 个项目，列表命令可查看 8 个可选技能。11 projects, 8 skills to choose from."></a>
 
-<b>合集收录 11 个项目，其中 8 个求职与创作 Agent Skills 可以通过下方命令选择安装。合集还有《12 仓中文 AI 求职 Skill 公开横评》与《2026 求职防身情报库》。</b>零订阅费、简历留在本机，在 [30 秒在线职业战力诊断](https://ouxxyy.github.io/ouba-classmate/#career-radar) 无需安装即可自测。<br>
+<b>合集收录 11 个项目，其中 8 个求职与创作 Agent Skills 可以通过下方命令选择安装。合集还有《12 仓中文 AI 求职 Skill 公开横评》与《2026 求职防身情报库》。</b>零订阅费、简历留在本机，在 [30 秒在线职业战力诊断](https://oubacareer.com/#career-radar) 无需安装即可自测。<br>
 <b>The collection lists 11 projects. Choose from 8 career and creative agent skills with the installer below, or explore a 12-repo open benchmark and 2026 interview &amp; offer-check handbook.</b> Zero subscription fee; local-first privacy.
 
-<a href="https://ouxxyy.github.io/ouba-classmate/#career-radar"><img src="https://img.shields.io/badge/%E2%96%B6_30S_CAREER_RADAR-%E5%9C%A8%E7%BA%BF%E8%AF%8A%E6%96%AD-e85a34?style=for-the-badge" alt="30s Career Radar"></a>
+<a href="https://oubacareer.com/#career-radar"><img src="https://img.shields.io/badge/%E2%96%B6_30S_CAREER_RADAR-%E5%9C%A8%E7%BA%BF%E8%AF%8A%E6%96%AD-e85a34?style=for-the-badge" alt="30s Career Radar"></a>
 <a href="https://github.com/ouxxyy/ouba-classmate/tree/main/benchmark"><img src="https://img.shields.io/badge/%E2%96%B6_12--REPO_BENCHMARK-%E7%9C%8B%E6%A8%AA%E8%AF%84-1f2937?style=for-the-badge" alt="12-Repo Benchmark"></a>
 <a href="https://github.com/ouxxyy/ouba-classmate"><img src="assets/stars/ouba-classmate.svg" alt="ouba-classmate on GitHub"></a>
 
@@ -47,7 +47,7 @@ I build open-source tools for Chinese-speaking job seekers. Use them to shortlis
 <b>简历与 JD 逐条对齐并强制绑定原文行号（`L1..Ln`），用 `jd-match-rubric/0.1.0` 确定性公式复算分数，产出现成可用的能力 / 成果 / 简洁三版岗位打招呼语。</b>Python 零依赖 + 279 项单测 + 本地 stdio MCP Server；不做视觉 PDF 排版。<br>
 <b>Line-anchored resume vs. JD audit with deterministic rubric scoring, local stdio MCP server, and three tailored outreach greeting drafts.</b> Zero external Python dependencies and 279 unit tests; strictly no fabricated metrics.
 
-<a href="https://ouxxyy.github.io/ouba-classmate/#resume-evidence-checker"><img src="https://img.shields.io/badge/%E2%96%B6_TRY_ONLINE_CHECKER-%E5%9C%A8%E7%BA%BF%E4%BD%93%E6%A3%80-0f294a?style=for-the-badge" alt="Try online checker"></a>
+<a href="https://oubacareer.com/#resume-evidence-checker"><img src="https://img.shields.io/badge/%E2%96%B6_TRY_ONLINE_CHECKER-%E5%9C%A8%E7%BA%BF%E4%BD%93%E6%A3%80-0f294a?style=for-the-badge" alt="Try online checker"></a>
 <a href="https://github.com/ouxxyy/jd-resume-match"><img src="assets/stars/jd-resume-match.svg" alt="jd-resume-match on GitHub"></a>
 
 <img src="assets/divider.svg" width="100%" alt="">
