@@ -7,10 +7,18 @@ I build open-source tools for Chinese-speaking job seekers. Use them to shortlis
 <b>9-year Product Manager at NetEase &amp; Sohu. 7 career moves, 10× salary growth, 100+ resume &amp; interview reviews. Turning proven career positioning, AI leverage, and creative workflows into free open-source tools.</b>
 
 <a href="https://github.com/ouxxyy/ouba-classmate"><img src="https://img.shields.io/badge/FLAGSHIP_SUITE-ouba--classmate-111318?style=for-the-badge" alt="Flagship Suite ouba-classmate"></a>
-<a href="#highlights"><img src="https://img.shields.io/badge/ORIGINAL_PROJECTS-11-d4b064?style=for-the-badge" alt="11 Original Projects"></a>
-<a href="https://github.com/ouxxyy/ouba-classmate/tree/main/benchmark"><img src="https://img.shields.io/badge/OPEN_BENCHMARK-12_REPOS-0284c7?style=for-the-badge" alt="12-Repo Benchmark"></a>
-<a href="https://ouxxyy.github.io/ouba-classmate/#career-radar"><img src="https://img.shields.io/badge/30S_CAREER_RADAR-%E5%9C%A8%E7%BA%BF%E8%AF%8A%E6%96%AD-e85a34?style=for-the-badge" alt="30s Career Radar"></a>
-<a href="https://interview.redboook.cn/"><img src="https://img.shields.io/badge/VOICE_INTERVIEW-%E5%9C%A8%E7%BA%BF%E9%99%AA%E7%BB%83-10b981?style=for-the-badge" alt="Voice Mock Interview"></a>
+<a href="https://ouxxyy.github.io/ouba-classmate/radar/"><img src="https://img.shields.io/badge/LIVE_RADAR-%E8%81%8C%E5%8A%BF%E9%9B%B7%E8%BE%BE-059669?style=for-the-badge" alt="Live Career Radar"></a>
+<a href="https://ouxxyy.github.io/ouba-classmate/en/benchmark/"><img src="https://img.shields.io/badge/OPEN_BENCHMARK-12_REPOS-0284c7?style=for-the-badge" alt="12-Repo Benchmark"></a>
+<a href="https://ouxxyy.github.io/ouba-classmate/interview-prep/"><img src="https://img.shields.io/badge/INTERVIEW_BANK-15_ROLES-e85a34?style=for-the-badge" alt="15 Role Interview Bank"></a>
+<a href="https://interview.redboook.cn/"><img src="https://img.shields.io/badge/VOICE_INTERVIEW-%E5%85%8D%E8%B4%B9%E9%99%AA%E7%BB%83-10b981?style=for-the-badge" alt="Free Voice Mock Interview"></a>
+<a href="https://ouxxyy.github.io/ouba-classmate/storyboard-prompts/"><img src="https://img.shields.io/badge/VIDEO_PROMPTS-KLING%2FSEEDANCE-7c3aed?style=for-the-badge" alt="Kling Seedance Storyboard Prompts"></a>
+
+> [!NOTE]
+> 📌 **精选原创项目导航（注：本账号 Fork 列表用于个人技术收藏，以下均为原创开源项目与公网产品）**：
+> - 📡 **[职势雷达（实时雇主招聘与职场变化）](https://ouxxyy.github.io/ouba-classmate/radar/)**：14 个雇主官网在招追踪 + 1,770+ 动态 + 公开 RSS / JSON API
+> - 🎙️ **[欧八面试陪练（免费免 API Key）](https://interview.redboook.cn/)** ｜ [15 岗位大厂深挖面试库](https://ouxxyy.github.io/ouba-classmate/interview-prep/)
+> - 📝 **[简历 JD 证据自检](https://albertou.redboook.cn/tools/resume-jd-check.html)** ｜ [15 家科技公司入职核查清单](https://ouxxyy.github.io/ouba-classmate/company-check/) ｜ [15 套可灵/即梦分镜库](https://ouxxyy.github.io/ouba-classmate/storyboard-prompts/)
+> - 🌐 **[English Hub & Benchmark](https://ouxxyy.github.io/ouba-classmate/en/)** ｜ [欧八个人咨询与免费自测站](https://albertou.redboook.cn/)
 
 > [!TIP]
 > 🎁 扫码关注公众号「欧八同学」，免费领取 **AI 案例与 Skill《大厂产品AI经验编程 200 套》** → [去扫码](#author)
